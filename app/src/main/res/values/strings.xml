@@ -1,5 +1,4 @@
 <resources>
-    <string name="app_name">Tavsyke</string>
-    <string name="age">Age</string>
-    <string name="your_heart_rate_limits_are">Your heart rate limits are %1$s - %2$s</string>
+    <string name="app_name">Elelaskuri</string>
+
 </resources>
